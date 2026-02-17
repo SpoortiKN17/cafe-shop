@@ -1,0 +1,7 @@
+{
+  "name": "Aura Brew - Artisanal Coffee & AI Experience",
+  "description": "A sophisticated, high-end cafe website featuring an interactive menu, AI-driven beverage recommendations based on mood, and a seamless visual experience.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
